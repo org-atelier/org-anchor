@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "org-anchor",
+  "name": "Org Anchor",
   "description": "Local-first knowledge copilot for Org-mode wiki",
   "version": "0.1.0",
   "permissions": ["sidePanel", "activeTab", "scripting", "storage"],
@@ -20,6 +20,6 @@
   ],
   "icons": {},
   "action": {
-    "default_title": "org-anchor"
+    "default_title": "Org Anchor"
   }
 }
