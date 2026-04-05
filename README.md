@@ -1,5 +1,7 @@
 # org-anchor ⚓
 
+> **🚧 Work in Progress** — Actively under development. APIs and features may change.
+
 A local-first knowledge copilot for [Org-mode](https://orgmode.org/) wikis. Browse the web, and your existing notes surface automatically in a sidebar — no cloud, no account, no tracking.
 
 Inspired by the [Analogy](https://analogy.website/) concept (smart copilot for Notion), but rebuilt from scratch for Org-mode users who want everything local and open source.
